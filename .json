@@ -2,9 +2,9 @@
   "image": "11notes/radarr",
   "name": "radarr",
   "root": "/radarr",
-  "build": "10918",
+  "build": "11103",
   "semver": {
-    "version": "7.0.3"
+    "version": "7.1.2"
   },
   "readme": {
     "description": "run Radarr rootless",
